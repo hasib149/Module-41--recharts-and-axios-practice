@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "name": "আরিফ",
+    "marks": { "physics": 85, "chemistry": 78, "math": 92, "bangla": 88 }
+  },
+  {
+    "id": 2,
+    "name": "সাবিনা",
+    "marks": { "physics": 72, "chemistry": 69, "math": 80, "bangla": 75 }
+  },
+  {
+    "id": 3,
+    "name": "হাসান",
+    "marks": { "physics": 90, "chemistry": 85, "math": 95, "bangla": 82 }
+  },
+  {
+    "id": 4,
+    "name": "জাহিদ",
+    "marks": { "physics": 64, "chemistry": 70, "math": 60, "bangla": 68 }
+  },
+  {
+    "id": 5,
+    "name": "মিম",
+    "marks": { "physics": 78, "chemistry": 74, "math": 85, "bangla": 80 }
+  },
+  {
+    "id": 6,
+    "name": "রাফি",
+    "marks": { "physics": 55, "chemistry": 60, "math": 58, "bangla": 65 }
+  },
+  {
+    "id": 7,
+    "name": "সুমি",
+    "marks": { "physics": 88, "chemistry": 82, "math": 90, "bangla": 85 }
+  },
+  {
+    "id": 8,
+    "name": "মাসুদ",
+    "marks": { "physics": 69, "chemistry": 72, "math": 75, "bangla": 70 }
+  },
+  {
+    "id": 9,
+    "name": "তানিয়া",
+    "marks": { "physics": 95, "chemistry": 90, "math": 98, "bangla": 92 }
+  },
+  {
+    "id": 10,
+    "name": "ফাহিম",
+    "marks": { "physics": 81, "chemistry": 76, "math": 84, "bangla": 79 }
+  }
+]
